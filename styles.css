@@ -1,0 +1,231 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f0f1a;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+/* === Main card === */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  width: 100%;
+  max-width: 560px;
+  overflow: hidden;
+}
+
+/* === Colored header banner === */
+.card h1 {
+  background: #1a1a2e;
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 900;
+  padding: 28px 36px;
+  margin: 0;
+  letter-spacing: -0.5px;
+  border-bottom: 4px solid #4f8ef7;
+}
+
+/* === Everything inside the card below header === */
+form,
+.conversion-info {
+  padding: 0 36px;
+}
+
+/* === Currency info box === */
+.conversion-info {
+  background: #eef4ff;
+  border-left: 4px solid #4f8ef7;
+  padding: 14px 36px;
+  font-size: 0.88rem;
+  color: #1a3a6b;
+  line-height: 2;
+}
+
+.conversion-info p:first-child {
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 2px;
+}
+
+/* === Form padding === */
+form {
+  padding: 28px 36px 36px;
+}
+
+/* === Form groups === */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4f8ef7;
+  margin-bottom: 6px;
+}
+
+/* === Editable input === */
+input[type="text"] {
+  border: 2px solid #d0d8e8;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  background: #f7f9ff;
+  color: #1a1a2e;
+  width: 100%;
+  transition: border-color 0.2s;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #4f8ef7;
+  background: #ffffff;
+}
+
+/* === Disabled inputs — clearly different === */
+input[type="text"]:disabled {
+  background: #f0f0f5;
+  color: #555;
+  border-color: #ddd;
+  cursor: not-allowed;
+  font-weight: 600;
+  color: #2a2a4a;
+}
+
+/* === Dropdown === */
+select {
+  padding: 10px 14px;
+  border: 2px solid #d0d8e8;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #f7f9ff;
+  color: #1a1a2e;
+  width: 100%;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+select:focus {
+  border-color: #4f8ef7;
+}
+
+/* === Tip slider row === */
+.tip-row {
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tip-row label {
+  margin-bottom: 0;
+  white-space: nowrap;
+  min-width: 28px;
+}
+
+#tipSlider {
+  flex: 1;
+  min-width: 120px;
+  accent-color: #4f8ef7;
+  height: 6px;
+  cursor: pointer;
+}
+
+/* === Tip percentage dark display box === */
+.tip-pct {
+  width: 64px !important;
+  text-align: center;
+  background: #1a1a2e !important;
+  color: #4f8ef7 !important;
+  border: 2px solid #4f8ef7 !important;
+  border-radius: 8px !important;
+  font-weight: 900 !important;
+  font-size: 1rem !important;
+}
+
+/* === Section dividers between groups === */
+.form-group:nth-child(3),
+.form-group:nth-child(6) {
+  padding-top: 20px;
+  border-top: 1px solid #eef0f6;
+}
+
+/* === Error message === */
+.error-msg {
+  color: #d9363e;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-top: 5px;
+  min-height: 18px;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+/* === Tax Exempt checkbox === */
+.checkbox-group {
+  padding-top: 20px;
+  border-top: 1px solid #eef0f6;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.checkbox-group input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #4f8ef7;
+  cursor: pointer;
+}
+
+/* === Responsive: mobile === */
+@media (max-width: 480px) {
+  .card h1 {
+    font-size: 1.4rem;
+    padding: 20px 20px;
+  }
+
+  .conversion-info {
+    padding: 12px 20px;
+  }
+
+  form {
+    padding: 20px 20px 28px;
+  }
+
+  .tip-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #tipSlider {
+    width: 100%;
+  }
+
+  .tip-pct {
+    width: 100% !important;
+  }
+}

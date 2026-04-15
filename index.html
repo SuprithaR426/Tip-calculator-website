@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>International Tip Calculator</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="card">
+    <h1>Tip Calculator</h1>
+
+    <div class="conversion-info">
+      <p><strong>Currency conversion:</strong></p>
+      <p>$1 USD = €0.95 EUR for EUROS</p>
+      <p>$1 USD = ₹85 INR for Rupees</p>
+    </div>
+
+    <form id="tipForm">
+
+      <!-- Text input 1: Bill Total (the ONLY editable field) -->
+      <div class="form-group">
+        <label for="billTotal">Bill Total: $</label>
+        <input type="text" id="billTotal" placeholder="Enter bill amount" />
+        <span id="errorMsg" class="error-msg"></span>
+      </div>
+
+      <!-- Text input 2: Total Bill with Tax — DISABLED, always in USD -->
+      <div class="form-group">
+        <label for="billWithTax">Total Bill with Tax (11%):</label>
+        <input type="text" id="billWithTax" disabled />
+      </div>
+
+      <!-- Graduate requirement: Tax Exempt checkbox -->
+      <div class="form-group checkbox-group">
+        <label>
+          <input type="checkbox" id="taxExempt" />
+          Tax Exempt
+        </label>
+      </div>
+
+      <!-- Currency dropdown (US Dollars, Euros, Rupees) -->
+      <div class="form-group">
+        <label for="currency">Select Currency:</label>
+        <select id="currency">
+          <!--<option value="USD">US Dollars ($)</option>-->
+          <option value="EUR">Euros (€)</option>
+          <option value="INR">Rupees (₹)</option>
+        </select>
+      </div>
+
+      <!-- Range slider + Tip Percentage display box (DISABLED) -->
+      <div class="form-group tip-row">
+        <label for="tipSlider">Tip:</label>
+        <input type="range" id="tipSlider" min="0" max="100" value="0" />
+        <input type="text" id="tipPercent" class="tip-pct" disabled value="0" />
+      </div>
+
+      <!-- Text input 3: Converted Tip Amount — DISABLED -->
+      <div class="form-group">
+        <label for="convertedTip">Converted Tip Amount:</label>
+        <input type="text" id="convertedTip" disabled />
+      </div>
+
+      <!-- Text input 4: Converted Total Bill with Tip and Tax — DISABLED -->
+      <div class="form-group">
+        <label for="convertedTotal">Converted Total Bill with Tip and Tax:</label>
+        <input type="text" id="convertedTotal" disabled />
+      </div>
+
+
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
