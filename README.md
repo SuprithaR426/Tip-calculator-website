@@ -36,5 +36,5 @@ A responsive international tip calculator built with HTML, CSS, and JavaScript. 
 
 ## URLs
 
-- **GitHub Repository:** [your repo URL here]
-- **GitHub Pages:** [your pages URL here]
+- **GitHub Repository:** https://github.com/SuprithaR426/Tip-calculator-website
+- **GitHub Pages:** https://suprithar426.github.io/Tip-calculator-website/
